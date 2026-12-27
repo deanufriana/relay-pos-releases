@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: Download Latest Release
-    url: https://github.com/deanufriana/relay-pos-releases/releases/latest
-    about: Get the newest macOS and Windows installers for RelayPOS
+    url: https://github.com/deanufriana/tunaique-releases/releases/latest
+    about: Get the newest macOS and Windows installers for Tunaique
   - name: Changelog
-    url: https://github.com/deanufriana/relay-pos-releases/blob/main/CHANGELOG.md
+    url: https://github.com/deanufriana/tunaique-releases/blob/main/CHANGELOG.md
     about: View release history and notes

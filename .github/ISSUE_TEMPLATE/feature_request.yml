@@ -1,12 +1,12 @@
 name: Feature Request
-description: Suggest an improvement or new feature for RelayPOS
+description: Suggest an improvement or new feature for Tunaique
 title: "[Feature]: "
 labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
       value: |
-        Have an idea to make RelayPOS better? Share the problem you're trying to solve and how you'd like it to work.
+        Have an idea to make Tunaique better? Share the problem you're trying to solve and how you'd like it to work.
 
   - type: textarea
     id: problem
