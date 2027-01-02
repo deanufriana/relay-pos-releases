@@ -3,33 +3,43 @@
 [![Latest Release](https://img.shields.io/github/v/release/deanufriana/tunaique-releases?label=latest%20release&style=flat-square)](https://github.com/deanufriana/tunaique-releases/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/deanufriana/tunaique-releases/total?label=downloads&style=flat-square)](https://github.com/deanufriana/tunaique-releases/releases)
 [![Release Date](https://img.shields.io/github/release-date/deanufriana/tunaique-releases?label=released&style=flat-square)](https://github.com/deanufriana/tunaique-releases/releases/latest)
-[![Platforms](https://img.shields.io/badge/platforms-macOS%20(Apple%20Silicon)%20%7C%20Windows%20(x64)-informational?style=flat-square)](https://github.com/deanufriana/tunaique-releases/releases/latest)
+[![Platforms](https://img.shields.io/badge/platforms-macOS%20(Apple%20Silicon)%20%7C%20Windows%20(x64)%20%7C%20Android%20(APK)-informational?style=flat-square)](https://github.com/deanufriana/tunaique-releases/releases/latest)
+[![Status](https://img.shields.io/badge/status-public%20beta-amber?style=flat-square)](https://github.com/deanufriana/tunaique-releases/releases/latest)
 
-Official distribution and auto-update repository for **Tunaique**, a cross-platform Point of Sale (POS) desktop application built with Tauri.
+Official distribution and auto-update repository for **Tunaique**, a cross-platform Point of Sale (POS) application built with Tauri.
 
+> **Beta Notice:** Desktop and Android APK builds are currently in **Public Beta**. Please back up your store data regularly and report any issues you encounter.
+>
 > This repository hosts compiled installers, updater manifests, release notes, and public issue tracking. It does not contain application source code.
 
 ---
 
-## Download
+## Download (Beta)
 
-Always get the newest build from the [Latest Release](https://github.com/deanufriana/tunaique-releases/releases/latest) page.
+Always get the newest build from the [Latest Release](https://github.com/deanufriana/tunaique-releases/releases/latest) page (the badge above tracks the current version automatically).
 
-### Current Release: `v0.3.0`
-
-| Platform | Architecture | Installer | Format | Notes |
+| Platform | Architecture | Format | Status | Notes |
 | --- | --- | --- | --- | --- |
-| **macOS** | Apple Silicon (`aarch64`) | [Tunaique_0.3.0_aarch64.dmg](https://github.com/deanufriana/tunaique-releases/releases/download/v0.3.0/Tunaique_0.3.0_aarch64.dmg) | `.dmg` | Recommended for M1 / M2 / M3 / M4 Macs |
-| **Windows** | 64-bit (`x64`) | [Tunaique_0.3.0_x64-setup.exe](https://github.com/deanufriana/tunaique-releases/releases/download/v0.3.0/Tunaique_0.3.0_x64-setup.exe) | NSIS `.exe` | Recommended for most users |
-| **Windows** | 64-bit (`x64`) | [Tunaique_0.3.0_x64_en-US.msi](https://github.com/deanufriana/tunaique-releases/releases/download/v0.3.0/Tunaique_0.3.0_x64_en-US.msi) | `.msi` | Alternative for IT / managed deployments |
+| **Android** | Universal / ARM | `.apk` | **Beta** | Direct APK download (Google Play release coming later) |
+| **macOS** | Apple Silicon (`aarch64`) | `.dmg` | **Beta** | Recommended for M1 / M2 / M3 / M4 Macs |
+| **Windows** | 64-bit (`x64`) | NSIS `.exe` | **Beta** | Recommended for most users |
+| **Windows** | 64-bit (`x64`) | `.msi` | **Beta** | Alternative for IT / managed deployments |
 
 > Intel macOS (`x86_64`) and Linux builds are not currently published.
 
-Browse all previous versions on the [Releases](https://github.com/deanufriana/tunaique-releases/releases) page, or see what changed in [CHANGELOG.md](CHANGELOG.md).
+Browse all versions and direct asset links on the [Releases](https://github.com/deanufriana/tunaique-releases/releases) page, or see what changed in [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
 ## Installation
+
+### Android (APK — Beta)
+
+1. Download the `.apk` file from the [Latest Release](https://github.com/deanufriana/tunaique-releases/releases/latest) on your Android phone or tablet.
+2. When prompted, allow **Install unknown apps** for your browser in **Settings**.
+3. Tap **Install** and open **Tunaique**.
+
+> Always verify you are downloading from the official Tunaique website or this repository.
 
 ### macOS (Apple Silicon)
 
